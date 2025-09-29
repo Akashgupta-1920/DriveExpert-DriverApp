@@ -7,11 +7,14 @@
     "icon": "./assets/images/icon.png",
     "scheme": "drivexpertd",
     "userInterfaceStyle": "automatic",
-    "newArchEnabled": true,
+    "newArchEnabled": false,
     "ios": {
+      "bundleIdentifier": "com.anonymous.DriveXpertD",
       "supportsTablet": true
     },
     "android": {
+      "package": "com.drivexpert.driver",
+      "googleServicesFile": "./google-services.json",
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#ffffff"
@@ -33,10 +36,19 @@
           "resizeMode": "contain",
           "backgroundColor": "#ffffff"
         }
-      ]
+      ],
+      "expo-font",
+      "expo-web-browser",
+      "expo-secure-store"
     ],
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "0d9c0b2c-91eb-47d1-82c7-1220accd9eb6"
+      }
     }
   }
 }
