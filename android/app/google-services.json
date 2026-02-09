@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "257081197985",
+    "project_id": "my-notification-9df4d",
+    "storage_bucket": "my-notification-9df4d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:257081197985:android:c957afe516445a47b937e0",
+        "android_client_info": {
+          "package_name": "com.drivexpert.driver"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDptcpDIpjkdjVz2h8-uACCS0LhP8va8IY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:257081197985:android:4a6f3d2efa927dfbb937e0",
+        "android_client_info": {
+          "package_name": "com.drivexpert.user"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDptcpDIpjkdjVz2h8-uACCS0LhP8va8IY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
